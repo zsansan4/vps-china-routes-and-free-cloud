@@ -10,6 +10,7 @@
 - [四、免费云、CDN 与 VPS 避坑](#四免费云cdn-与-vps-避坑)
 - [五、便宜年付 VPS 避坑](#五便宜年付-vps-避坑)
 - [六、免费 AI 额度速查](#六免费-ai-额度速查)
+- [七、免费云托管与 PaaS 额度（2026-12-24 更新）](#七免费云托管与-paas-额度2026-12-24-更新)
 
 ## 一、回国线路选型
 
@@ -123,6 +124,28 @@ sysctl net.ipv4.tcp_congestion_control
 - Claude API 无公开 Free tier；GitHub Models 已于 2026-07-30 起全面退役。
 
 延伸阅读：[免费 AI 额度汇总](https://vpslu.com/yangmao/free-ai-credits-roundup.html)
+
+## 七、免费云托管与 PaaS 额度（2026-12-24 更新）
+
+2026-12-24 按各家官方文档和定价页核对的免费档对照（资料整理，非注册实测）：
+
+| 平台 | 免费档主要额度 | 超限 / 暂停规则 | 最需要注意 |
+|---|---|---|---|
+| Cloudflare Workers Free | 每天 100,000 次请求（UTC 零点重置）；每次请求 10 ms CPU；128 MB 内存 | 超限返回 Error 1027，等到 UTC 零点恢复，不自动扣费 | 10 ms CPU 是硬门槛 |
+| Vercel Hobby | 每月 100 GB 流量、100 万次 CDN 请求、100 万次函数调用 | 多数功能超限后要等 30 天才能再用 | 条款限个人或非商业用途；默认同意内容用于 AI 训练，可退出 |
+| Supabase Free | 500 MB 数据库；5 GB 出站流量；1 GB 文件存储；最多 2 个活跃项目 | 7 天内数据库活动太少会自动暂停，1 年内可恢复 | 有真实用户时暂停就是故障 |
+| Netlify Free | 每月 300 积分，部署、计算、流量、请求共用；部署预览不限 | 积分用完暂停到下个周期；一个项目超限会连带暂停账号下所有项目 | 旧教程的流量 / 构建分钟口径已过期 |
+| Railway Free | 每月 5 美元用量额度；1 个项目最多 3 个服务；每服务 0.5 GB 内存 | 容器服务 5–10 分钟无出站流量会休眠；静态网站不休眠 | 官方明示不需要信用卡 |
+
+延伸阅读：
+
+- [Cloudflare Workers 免费档：每天10万次请求，10ms CPU是硬门槛](https://vpslu.com/yangmao/cloudflare-workers-free-tier.html)
+- [Vercel Hobby 免费档：100GB流量，但只限个人非商用](https://vpslu.com/yangmao/vercel-hobby-free-tier.html)
+- [Supabase 免费档：500MB数据库，1周不活跃自动暂停](https://vpslu.com/yangmao/supabase-free-tier.html)
+- [Netlify 免费档改积分制：每月300积分，旧教程口径全过期](https://vpslu.com/yangmao/netlify-free-tier-credits.html)
+- [Railway 免费档：每月5美元额度免绑卡，闲时休眠](https://vpslu.com/yangmao/railway-free-tier.html)
+- [2026 免费虚拟主机合集](https://vpslu.com/yangmao/free-web-hosting-collection-2026.html)
+- [2026年12月免费VPS大全](https://vpslu.com/yangmao/free-vps-roundup-2026-12.html)
 
 ---
 
