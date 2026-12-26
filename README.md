@@ -11,6 +11,7 @@
 - [五、便宜年付 VPS 避坑](#五便宜年付-vps-避坑)
 - [六、免费 AI 额度速查](#六免费-ai-额度速查)
 - [七、免费云托管与 PaaS 额度（2026-12-24 更新）](#七免费云托管与-paas-额度2026-12-24-更新)
+- [八、静态站免费托管对比（2026-12-25 更新）](#八静态站免费托管对比2026-12-25-更新)
 
 ## 一、回国线路选型
 
@@ -68,6 +69,7 @@ sysctl net.ipv4.tcp_congestion_control
 - 商家写的线路名只是标注，买前问清方向和三网分别走什么。
 
 延伸阅读：[VPS 测试 IP 和 Looking Glass 怎么用](https://vpslu.com/reviews/vps-test-ip-looking-glass-guide-2026-12.html)
+- [VPS 测速脚本速查：NextTrace 回程、YABS 参数、融合怪与 IPQuality 怎么选](https://vpslu.com/reviews/vps-speedtest-route-ip-quality-scripts-2026-12.html)
 
 ## 四、免费云、CDN 与 VPS 避坑
 
@@ -146,6 +148,24 @@ sysctl net.ipv4.tcp_congestion_control
 - [Railway 免费档：每月5美元额度免绑卡，闲时休眠](https://vpslu.com/yangmao/railway-free-tier.html)
 - [2026 免费虚拟主机合集](https://vpslu.com/yangmao/free-web-hosting-collection-2026.html)
 - [2026年12月免费VPS大全](https://vpslu.com/yangmao/free-vps-roundup-2026-12.html)
+
+## 八、静态站免费托管对比（2026-12-25 更新）
+
+静态站不一定要买 VPS。下面按 2026-12-25 核对的官方页面整理，属于资料整理，额度以后可能调整。
+
+| 平台 | 免费档里和静态站最相关的一点 | 需要留意 |
+|---|---|---|
+| Cloudflare Pages | 静态资源请求免费且不限量，每月 500 次构建 | 构建次数有上限 |
+| Vercel Hobby | 每月 100 GB 流量 | 服务条款限定个人或非商业用途 |
+| Netlify Free | 每月 300 积分，部署、流量和请求共用 | 积分用完后项目暂停 |
+| GitHub Pages | 适合直接从仓库发布静态页 | 和 Cloudflare Pages 的容量、流量口径不同，对比时不要混用旧数字 |
+
+延伸阅读：
+
+- [Cloudflare Pages vs Vercel vs Netlify 免费档对比 2026](https://vpslu.com/yangmao/cloudflare-pages-vs-vercel-vs-netlify-free-2026.html)
+- [GitHub Pages vs Cloudflare Pages 免费建站对比 2026](https://vpslu.com/yangmao/github-pages-vs-cloudflare-pages-free-2026.html)
+
+服务器上的防火墙、数据库、备份和迁移命令，见另一份目录 [linux-vps-ops-cheatsheet-cn](https://github.com/zsansan4/linux-vps-ops-cheatsheet-cn)。
 
 ---
 
