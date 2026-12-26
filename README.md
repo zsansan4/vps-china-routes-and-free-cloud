@@ -37,6 +37,8 @@
 - [回国线路怎么选：CN2 GIA、9929、4837、CMIN2 分别适合电信、联通、移动哪家](https://vpslu.com/reviews/china-return-route-cn2-9929-4837-cmin2-guide.html)
 - [2026 VPS 回国线路怎么选：CN2 GIA、9929、CMIN2 和普通线路的区别](https://vpslu.com/reviews/cn2-gia-9929-cmin2-line-guide.html)
 
+如果想看一台标注了双向三网精品的美西机器，可以对照 2026-12-26 核对的现货整理：[PanStar 洛杉矶 LAX Premium 现货整理：双向 CN2 GIA / 9929 / CMIN2](https://vpslu.com/reviews/panstar-la-lax-premium-cn2-9929-cmin2-2026-12.html)。该文是资料整理，不是真机实测。「双向 CN2 GIA / 9929 / CMIN2」和「美国原生 IP」都是商家官网标注。当时 6 档都显示有货，入门档 LAXPre Nano 为 1 vCPU / 1 GB / 10 GB、500 Mbps、月付 $6.99，官网另标注年付 17% 折扣。库存会变，晚高峰表现仍要以自己宽带下的测试为准。建议先月付试，再决定要不要续更长周期。
+
 ## 二、BBR 开启速查
 
 前提：内核 ≥ 4.9，且是 KVM 等独立内核虚拟化。LXC / OpenVZ 与宿主机共享内核，容器内通常无法自行开启。
@@ -117,6 +119,12 @@ sysctl net.ipv4.tcp_congestion_control
 
 - [VPS 年付避坑：续费同价、不退款、IP 更换次数和商家跑路风险清单](https://vpslu.com/reviews/vps-annual-plan-pitfalls-guide.html)
 - [按预算选 VPS：年付 10 美元、30 美元、60 美元各能买到什么](https://vpslu.com/reviews/vps-budget-guide-2026.html)
+- [2026 年底低价年付 VPS 分场景选机对比：建站、稳定回国线路与跑 Docker 怎么挑](https://vpslu.com/reviews/budget-annual-vps-buying-guide-2026-12.html)
+- [腾讯云国际站轻量新客价：2核2G 年付 $10.08，香港 2核4G 年付 $72](https://vpslu.com/yangmao/tencent-intl-lighthouse-newcomer.html)
+
+按用途分开看，比只比年付数字更稳：海外建站、国内直连、跑 Docker，看重的分别是续费、线路和内存。上面这篇分场景对比整理了 RackNerd、RakSmart、搬瓦工和 DMIT 在 2026 年 11–12 月已核实的常驻或年末套餐。
+
+腾讯云国际站轻量是另一类海外轻量机。按该文 2026-12-16 核对，新客价当时有三档：入门档 2核2G / 40G / 20Mbps，年付 $10.08（月付 $1.68），地域为新加坡、硅谷、东京、首尔、法兰克福等；香港档 2核4G / 70G / 30Mbps / 2TB，年付 $72；大内存档 4核8G / 180G / 30Mbps / 5TB，年付 $86.4。仅国际站轻量新客、限购 1 台，续费价活动页未明示，应按刊例价预算。这是资料整理，不是下单实测。
 
 ## 六、免费 AI 额度速查
 
